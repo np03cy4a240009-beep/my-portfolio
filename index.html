@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ================= HERO SECTION WITH VIDEO BACKGROUND ================= -->
+<header id="hero">
+  <video autoplay loop muted id="video-background">
+      <source src="background-loop.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+  </video>
+
+  <nav class="navbar">
+      <span class="logo">My Portfolio</span>
+
+      <ul class="nav-links" id="nav-links">
+          <li><a href="#about">About Me</a></li>
+          <li><a href="#skills">My Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <button class="menu-toggle" id="menu-button" aria-expanded="false">
+          ☰
+      </button>
+  </nav>
+
+  <div class="hero-content">
+      <h1>Anugya Pokharel</h1>
+      <p>Frontend Developer & Cyber Security Enthusiast</p>
+  </div>
+</header>
+
+<!-- ================= ABOUT ================= -->
+<section id="about">
+  <h2>About Me</h2>
+  <p>Hello, My name is Anugya Pokharel. I am passionate about learning Cyber Security and this is my first portfolio.</p>
+</section>
+
+<!-- ================= SKILLS (FLEXBOX) ================= -->
+<section id="skills">
+  <h2>My Skills</h2>
+  <div class="skills-container">
+      <span class="skill-item">HTML</span>
+      <span class="skill-item">CSS</span>
+      <span class="skill-item">JavaScript</span>
+      <span class="skill-item">Cyber Security Basics</span>
+  </div>
+</section>
+
+<!-- ================= PROJECTS (CSS GRID) ================= -->
+<section id="projects">
+  <h2>My Projects</h2>
+
+  <div id="projects-grid">
+      <div class="project-card">
+          <img src="https://ucarecdn.com/6320962b-d4bf-4cfc-a66c-7972492f77c0/" alt="My Project Screenshot" width="100%">
+          <h3>ISA Project</h3>
+          <p>This is my ISA Project prepared for my 1st semester assessment.</p>
+      </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT FORM ================= -->
+<section id="contact">
+  <h2>Contact Me</h2>
+  <form id="contact-form">
+      <label>Name:</label>
+      <input type="text" id="name" required>
+
+      <label>Email:</label>
+      <input type="email" id="email" required>
+
+      <label>Message:</label>
+      <textarea id="message" required></textarea>
+
+      <button type="submit">Send</button>
+  </form>
+
+  <p id="status-message"></p>
+</section>
+
+<footer>
+  <p>© 2025 My Portfolio</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
